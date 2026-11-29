@@ -1,9 +1,4 @@
 
-
-**Author**
-- [giki](https://github.com/MeloMei/giki) — Software-engineering approach to LLM Wikis
-- [ensemble](https://github.com/MeloMei/ensemble) - A local desktop workbench for working with multiple AI agents in the same project
-
 **Collaborator**
 - [zszz3/AgentRecall](https://github.com/zszz3/AgentRecall) — Agent session management tool
 - [Taku-OS/taku-os](https://github.com/Taku-OS/taku-os) - An Android system built for agents, the first mobile AIOS in the world
