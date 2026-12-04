@@ -7,8 +7,4 @@
 - [multica-ai/multica](https://github.com/multica-ai/multica) — Open-source managed agents platform
 - [zeronsh/zeron](https://github.com/zeronsh/zeron) - A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.
 ---
-## lmao
 
-![snake](https://raw.githubusercontent.com/MeloMei/MeloMei/output/snake-dark.svg)
-
----
