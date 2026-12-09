@@ -1,10 +1,2 @@
-
-**Collaborator**
-- [zszz3/AgentRecall](https://github.com/zszz3/AgentRecall) — Agent session management tool
-- [Taku-OS/taku-os](https://github.com/Taku-OS/taku-os) - An Android system built for agents, the first mobile AIOS in the world
-
-**Contributor**
-- [multica-ai/multica](https://github.com/multica-ai/multica) — Open-source managed agents platform
-- [zeronsh/zeron](https://github.com/zeronsh/zeron) - A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.
----
-
+<!-- Regenerate the card: edit card/profile.json, then `cd card && pip install -r requirements.txt && python build.py` (writes whoami.svg). -->
+<img src="card/whoami.svg" alt="Retro CRT terminal card: ASCII portrait of Melo's hippo avatar with a whoami profile summary" width="100%">
