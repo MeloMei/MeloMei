@@ -1,0 +1,79 @@
+{
+  "title": "Retro CRT terminal card: ASCII portrait of Melo's hippo avatar with a whoami profile summary",
+  "avatar": {
+    "source": "avatar.png",
+    "columns": 80
+  },
+  "command": "$ whoami",
+  "info": [
+    {
+      "text": "melo@github",
+      "role": "accent"
+    },
+    {
+      "text": "AI-native builder"
+    },
+    {
+      "text": ""
+    },
+    {
+      "text": "-----------",
+      "role": "dim"
+    },
+    {
+      "key": "OS",
+      "value": "macOS"
+    },
+    {
+      "key": "Shell",
+      "value": "ghostty"
+    },
+    {
+      "key": "Languages",
+      "value": "Kotlin, Swift, TypeScript, Java, Python"
+    },
+    {
+      "key": "Agents",
+      "value": "Claude Code, Codex, Antigravity"
+    },
+    {
+      "key": "Contact",
+      "value": "melomei231226@gmail.com"
+    }
+  ],
+  "prompt": "melo@github:~$ ",
+  "bezel": {
+    "badge": "MELO·CRT",
+    "power": "POWER"
+  },
+  "ansi": [
+    [
+      "#0f0f0f",
+      "#aa0000",
+      "#00aa00",
+      "#aa5500",
+      "#0000aa",
+      "#aa00aa",
+      "#00aaaa",
+      "#aaaaaa"
+    ],
+    [
+      "#555555",
+      "#ff5555",
+      "#55ff55",
+      "#ffff55",
+      "#5555ff",
+      "#ff55ff",
+      "#55ffff",
+      "#ffffff"
+    ]
+  ],
+  "theme": {
+    "phosphor": "#ff9a3c",
+    "accent": "#ffdcae",
+    "command": "#fff1dd",
+    "screen_center": "#180c05",
+    "screen_edge": "#060201",
+    "led": "#ff7a26"
+  }
+}
